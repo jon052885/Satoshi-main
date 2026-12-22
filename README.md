@@ -31,7 +31,7 @@ Replace the commands above with the actual steps for your project.
 
 ## Usage
 
-Provide examples for how to run or use the project. For example:
+Provide examples of how to run or use the project. For example:
 
 ```bash
 # run the main program
@@ -46,22 +46,7 @@ Contributions are welcome. Describe your preferred workflow (fork & PR, coding s
 
 ## License
 
-Specify a license for your project. If you're not sure, consider adding an OSI-approved license such as MIT:
-
-```
-MIT License
-
-Copyright (c) 2026 jon052885
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-[...full license text...]
-```
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
 ## Contact
 
