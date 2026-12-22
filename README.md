@@ -46,7 +46,7 @@ Contributions are welcome. Describe your preferred workflow (fork & PR, coding s
 
 ## License
 
-No license file is present in this repository. The incomplete MIT example previously shown in this README is not a complete license grant. Do not assume the project may be reused or redistributed; the maintainer should choose and add an appropriate license before granting those rights.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
 ## Contact
 
