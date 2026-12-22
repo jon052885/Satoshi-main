@@ -31,7 +31,7 @@ Replace the commands above with the actual steps for your project.
 
 ## Usage
 
-Provide examples of how to run or use the project. For example:
+Provide examples for how to run or use the project. For example:
 
 ```bash
 # run the main program
@@ -42,7 +42,7 @@ Explain any configuration or environment variables.
 
 ## Contributing
 
-Contributions are welcome. Describe your preferred workflow (fork & PR, coding standards, etc.).
+Contributions are welcome. Describe your preferred workflow (fork & PR, coding standards, tests, etc.).
 
 ## License
 
