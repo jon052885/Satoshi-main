@@ -31,7 +31,7 @@ Replace the commands above with the actual steps for your project.
 
 ## Usage
 
-Provide examples for how to run or use the project. For example:
+Provide examples of how to run or use the project. For example:
 
 ```bash
 # run the main program
@@ -46,7 +46,7 @@ Contributions are welcome. Describe your preferred workflow (fork & PR, coding s
 
 ## License
 
-Specify a license for your project. If you're not sure, consider adding an OSI-approved license such as MIT:
+Specify the license for your project. If you're not sure, consider adding an OSI-approved license such as MIT:
 
 ```
 MIT License
@@ -66,6 +66,10 @@ furnished to do so, subject to the following conditions:
 ## Contact
 
 Add contact or maintainer info here (email, GitHub handle, etc.).
+
+## Maintainer
+
+[@jon052885](https://github.com/jon052885)
 
 ---
 
