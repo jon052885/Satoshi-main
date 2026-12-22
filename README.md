@@ -42,11 +42,11 @@ Explain any configuration or environment variables.
 
 ## Contributing
 
-Contributions are welcome. Describe your preferred workflow (fork & PR, coding standards, tests, etc.).
+Contributions are welcome. Describe your preferred workflow (fork & PR, coding standards, etc.).
 
 ## License
 
-Specify the license for your project. If you're not sure, consider adding an OSI-approved license such as MIT:
+Specify a license for your project. If you're not sure, consider adding an OSI-approved license such as MIT:
 
 ```
 MIT License
